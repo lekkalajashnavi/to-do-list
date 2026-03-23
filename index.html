@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Professional ToDo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>✨ Smart ToDo Manager</h1>
+
+  <!-- Task Input Section -->
+  <div class="input-section">
+    <input type="text" id="taskInput" placeholder="Enter your task">
+
+    <input type="date" id="dateInput">
+
+    <input type="time" id="timeInput">
+
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+    <button onclick="setFilter('all')">All</button>
+    <button onclick="setFilter('completed')">Completed</button>
+    <button onclick="setFilter('pending')">Pending</button>
+    <button onclick="setFilter('overdue')">Overdue</button>
+    <button onclick="setFilter('important')">Important</button>
+  </div>
+
+  <!-- Task List -->
+  <ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
